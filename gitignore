@@ -1,0 +1,48 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+local.settings.json
+.azure/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark / Delta local artifacts
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+_checkpoint/
+
+# Databricks
+.databricks/
+.databrickscfg
+
+# Data files (download from Kaggle, do not commit)
+data/
+*.csv
+*.parquet
+*.zip
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
