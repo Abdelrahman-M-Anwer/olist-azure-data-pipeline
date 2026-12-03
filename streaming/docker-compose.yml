@@ -1,0 +1,7 @@
+services:
+  olist-producer:
+    build: .
+    container_name: olist_streaming_producer
+    env_file:
+      - .env
+    restart: "no"
