@@ -197,7 +197,7 @@ docker-compose up --build
 ```
 
 ### Step 3: Execute Databricks & Synapse Pipelines
-1. Import the notebooks from `notebooks/` into **Azure Databricks** and run `01_bronze_streaming.ipynb`, `02_silver_cleaning.ipynb`, and `03_gold_modeling.ipynb` sequentially.
+1. Import the notebooks from `notebooks/` into **Azure Databricks** and run `01_bronze_streaming.ipynb`, `02_silver_cleaning.ipynb`, and `03_gold_modeling_fixed.ipynb` sequentially.
 2. Execute `sql/synapse_gold_views.sql` in **Azure Synapse Analytics** (`Built-in` serverless SQL pool) to initialize `olist_gold_db` and expose the Gold Star Schema views.
 
 ### Step 4: Launch the Streamlit Executive Dashboard
