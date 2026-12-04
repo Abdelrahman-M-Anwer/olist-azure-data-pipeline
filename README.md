@@ -28,7 +28,7 @@ This project implements a **production-grade, end-to-end Cloud Data Engineering 
    - **Azure Databricks** consumes live events via **Spark Structured Streaming** and writes append-only raw **Delta Lake** tables (`bronze/orders_stream`) to ADLS Gen2 with fault-tolerant checkpointing.
 3. **Silver Layer (`notebooks/02_silver_cleaning.ipynb`):**
    - PySpark pipelines enforce strict schemas, deduplicate records, standardize timestamps, map English product categories, and enrich seller profiles by joining **Marketing Qualified Leads (MQL)** and **Closed Deals** funnel datasets.
-4. **Gold Layer (`notebooks/03_gold_modeling.ipynb`):**
+4. **Gold Layer (`notebooks/03_gold_modeling_fixed.ipynb`):**
    - Curated datasets are modeled into a **Star / Constellation Schema** with deterministic Surrogate Keys (`xxhash64`) and automated financial reconciliation and pipeline health checks.
 5. **Serverless SQL Serving (`sql/synapse_gold_views.sql`):**
    - **Azure Synapse Analytics** (`olist_gold_db`) exposes all Gold Delta Lake tables via zero-copy `OPENROWSET` SQL views for BI and ad-hoc SQL consumption.
@@ -120,9 +120,24 @@ olist-azure-data-pipeline/
 ├── dashboard/
 │   ├── .streamlit/
 │   │   └── config.toml
-│   ├── app.py
+│   ├── assets/
+│   │   ├── logo/
+│   │   │   └── olist_logo.png
+│   │   └── styles/
+│   │       └── olist.css
 │   ├── components/
-│   └── data/
+│   │   └── ui.py
+│   ├── config/
+│   │   └── settings.py
+│   ├── services/
+│   │   ├── analytics.py
+│   │   └── data_loader.py
+│   ├── views/
+│   │   ├── page_live.py
+│   │   ├── page_sales.py
+│   │   ├── page_customer_product.py
+│   │   └── page_delivery_payments.py
+│   └── app.py
 ├── docs/
 │   ├── images/
 │   │   ├── 01_architecture_diagram.jpeg
@@ -141,7 +156,7 @@ olist-azure-data-pipeline/
 ├── notebooks/
 │   ├── 01_bronze_streaming.ipynb
 │   ├── 02_silver_cleaning.ipynb
-│   └── 03_gold_modeling.ipynb
+│   └── 03_gold_modeling_fixed.ipynb
 ├── sql/
 │   └── synapse_gold_views.sql
 └── streaming/
