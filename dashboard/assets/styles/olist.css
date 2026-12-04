@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Soleil', 'Proxima Nova', 'Plus Jakarta Sans', Arial, sans-serif;
+    color: #312F4F;
+}
+
+.stApp {
+    background-color: #F4F5FA;
+}
+
+.block-container {
+    padding-top: 1.25rem;
+    padding-bottom: 2.5rem;
+    max-width: 1380px;
+}
+
+/* Clean White Editorial Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #FFFFFF;
+    border-right: 1px solid #E5E5F2;
+}
+
+#MainMenu, footer {visibility: hidden;}
+header[data-testid="stHeader"] {background: transparent;}
+
+/* Sidebar Radio Navigation */
+div[role="radiogroup"] > label {
+    background-color: transparent;
+    border-radius: 8px;
+    padding: 0.6rem 0.9rem;
+    margin-bottom: 0.2rem;
+    transition: background-color 0.15s ease;
+}
+
+div[role="radiogroup"] > label:hover {
+    background-color: #E6EEFF;
+}
+
+div[role="radiogroup"] > label[data-checked="true"] {
+    background-color: #0C29D0 !important;
+}
+
+div[role="radiogroup"] > label[data-checked="true"] p {
+    color: #FFFFFF !important;
+    font-weight: 600 !important;
+}
+
+/* Signature Olist Top Banner */
+.olist-hero-banner {
+    background-color: #FFFFFF;
+    border-left: 5px solid #0C29D0;
+    border-top: 1px solid #E5E5F2;
+    border-right: 1px solid #E5E5F2;
+    border-bottom: 1px solid #E5E5F2;
+    border-radius: 10px;
+    padding: 1.2rem 1.5rem;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.olist-hero-kicker {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #0C29D0;
+    margin-bottom: 0.2rem;
+}
+
+.olist-hero-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #0B134A;
+    margin: 0;
+    letter-spacing: -0.02em;
+}
+
+.olist-hero-subtitle {
+    font-size: 0.85rem;
+    color: #696D8C;
+    margin: 0.25rem 0 0 0;
+}
+
+/* Editorial Insight Callout (Storytelling Strip) */
+.olist-story-callout {
+    background-color: #E6EEFF;
+    border-left: 4px solid #0C29D0;
+    border-radius: 8px;
+    padding: 0.85rem 1.15rem;
+    margin-bottom: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.olist-story-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #0C29D0;
+    flex-shrink: 0;
+}
+
+.olist-story-text {
+    font-size: 0.86rem;
+    color: #0B134A;
+    line-height: 1.45;
+}
+
+/* Unified Metric Strip (Replaces generic boxed cards) */
+.olist-metric-strip {
+    background-color: #FFFFFF;
+    border: 1px solid #E5E5F2;
+    border-radius: 10px;
+    padding: 1.1rem 0.5rem;
+    margin-bottom: 1.1rem;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.olist-metric-cell {
+    padding: 0 1.25rem;
+    border-right: 1px solid #E5E5F2;
+}
+
+.olist-metric-cell:last-child {
+    border-right: none;
+}
+
+.olist-metric-label {
+    font-size: 0.74rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #696D8C;
+    margin-bottom: 0.35rem;
+}
+
+.olist-metric-num {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #0B134A;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+.olist-metric-sub {
+    font-size: 0.77rem;
+    color: #50557C;
+    margin-top: 0.3rem;
+}
+
+/* Chart Typography */
+.olist-chart-title {
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: #0B134A;
+    margin: 0;
+}
+
+.olist-chart-desc {
+    font-size: 0.79rem;
+    color: #696D8C;
+    margin: 0.15rem 0 0.65rem 0;
+}
+
+.stButton > button {
+    background-color: #0C29D0;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.stButton > button:hover {
+    background-color: #364EF7;
+}
