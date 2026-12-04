@@ -195,9 +195,9 @@ streamlit run dashboard/app.py
 ## 7. Project Team & Acknowledgments
 Developed by **Team 5** as part of the **Digital Egypt Pioneers Initiative (DEPI) — Microsoft Data Engineering Track**:
 - **Tasneem Saleh** — Real-Time Streaming Ingestion (Event Hubs/Producer), Databricks Medallion Pipeline & Streamlit Executive Dashboard
-- **Abdelrahman Anwar** — Repository Management, Cloud Architecture & Technical Documentation
+- **Abdelrahman Mahmoud** — Repository Management, Cloud Architecture & Technical Documentation
 - **Mohamed Hossam** — Data Engineering & Pipeline Integration
-- **Abdelrahman** — Data Modeling & Analytics
-- **Belal El-Mokhtar** — Serving Layer & BI Analytics
+- **Abdelrahman Mazen** — Data Modeling & Analytics
+- **Belal Mohamed Ahmed** — Serving Layer & BI Analytics
 
 *Dataset Source: [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) & [Marketing Funnel by Olist](https://www.kaggle.com/datasets/olistbr/marketing-funnel-olist).*
